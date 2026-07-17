@@ -30,6 +30,7 @@ for sotuv in saralangan:
   print(sotuv)
 #5
 qimmat = [sotuv for sotuv in sotuvlar if sotuv["jami"] > 500000]
+
 print("\n5. 500 mingdan qimmat sotuvlar")
 print(qimmat)
 #6
