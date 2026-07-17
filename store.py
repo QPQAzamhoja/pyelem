@@ -1,7 +1,7 @@
 sotuvlar = [
   {"mijoz": "Ali", "mahsulot": "Klaviatura", "soni":2, "narx":250000},
   {"mijoz": "Vali", "mahsulot": "Sichqoncha", "soni":5, "narx":90000},
-  {"mijoz": "Ali", "mahsulot": "Monitor", "soni":1, "narx":250000},
+  {"mijoz": "Ali", "mahsulot": "Monitor", "soni":1, "narx":2100000},
 ]
 #1
 for sotuv in sotuvlar:
